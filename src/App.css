@@ -1,0 +1,318 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+}
+
+.header {
+  background: linear-gradient(90deg, #800080 0%, #ff4500 50%, #ffa500 100%);
+  padding: 15px;
+  text-align: center;
+  color: white;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  width: 50%;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  max-width: 100%;
+}
+
+.search-button {
+  background-color: #800080;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.main-content {
+  display: flex;
+  padding: 20px;
+  gap: 30px;
+}
+
+.movies-section {
+  flex: 3;
+}
+
+.favorites-section {
+  flex: 2;
+}
+
+.movies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.movie-card {
+  display: flex;
+  background: white;
+  border: 1px solid #ffb6c1;
+  border-radius: 12px;
+  padding: 15px;
+  gap: 20px;
+}
+
+.movie-poster {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.movie-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.movie-title {
+  font-size: 20px;
+  color: #000;
+}
+
+.movie-year {
+  color: #555;
+}
+
+.fav-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.active-btn {
+  background-color: #800080;
+  color: white;
+}
+
+.disabled-btn {
+  background-color: #808080;
+  color: #ddd;
+  cursor: not-allowed;
+}
+
+.favorites-box {
+  background-color: #ffffff;
+  border: 1px solid #ffb6c1;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 300px;
+}
+
+.fav-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0;
+  font-size: 16px;
+}
+
+.list-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.list-name-input {
+  padding: 8px;
+  border: 1px solid #666;
+  border-radius: 4px;
+  background-color: #ffffff;
+}
+
+.action-btn {
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+}
+
+.purple-btn {
+  background-color: #710071 !important;
+  color: white !important;
+}
+
+.gray-btn {
+  background-color: #777777 !important;
+  color: #222222 !important;
+}
+
+.style-look-btn {
+  background-color: #710071 !important;
+  color: white !important;
+}
+
+.saved-lists-page-full {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
+  z-index: 99999;
+  padding: 40px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.saved-lists-outer-border {
+  border: 1px solid #cccccc;
+  border-radius: 15px;
+  padding: 30px 50px 30px 30px;
+  width: 100%;
+  max-width: 850px;
+  background-color: #ffffff;
+}
+
+.saved-lists-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+}
+
+.saved-list-card-full {
+  position: relative;
+  border: 1px solid #cccccc;
+  border-radius: 18px;
+  padding: 25px 30px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.saved-list-title-full {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  text-decoration: underline;
+}
+
+.saved-list-movies {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.saved-movie-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.imdb-badge {
+  background-color: #ffd700;
+  color: black;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  border: 1px solid #b8860b;
+}
+
+.imdb-badge:hover {
+  background-color: #ffcc00;
+}
+
+.img-style-close-btn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.img-style-close-btn-outer {
+  position: absolute;
+  right: -42px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.img-style-close-btn:hover, .img-style-close-btn-outer:hover {
+  background-color: #b20710;
+}
+
+.input-empty {
+  background-color: #ffffff !important;
+  border: 1px solid #777777 !important;
+}
+
+.input-active {
+  background-color: #ffffff !important;
+  border: 1px solid #000000 !important;
+}
+
+.movies-toggle-btn {
+  width: fit-content;
+  padding: 12px 30px !important;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
